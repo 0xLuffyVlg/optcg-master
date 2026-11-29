@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T13:06:18.641Z",
-  "date_label": "samedi 28 novembre",
+  "updated_at": "2026-11-29T13:28:42.587Z",
+  "date_label": "dimanche 29 novembre",
   "all": {
     "hausses": [
       {
@@ -322,19 +322,19 @@
         "image_url": "https://scalpeurs.com/img/cards-jp/champ2023-p003.webp"
       },
       {
-        "id": "jp-promo-lecafig-OP01-001-reg-2",
-        "card_code": "OP01-001",
-        "name": "Roronoa Zoro",
-        "variant_label": "Base",
-        "subtitle": "OP01-001",
-        "rarity": "L",
+        "id": "jp-champ2024-OP09-069-reg-26",
+        "card_code": "OP09-069",
+        "name": "Trafalgar Law",
+        "variant_label": "Trafalgar Law",
+        "subtitle": "OP09-069 · Trafalgar Law",
+        "rarity": "R",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 250,
-        "previous_price": 75,
-        "diff_eur": 175,
-        "diff_percent": 233.6,
-        "image_url": "https://scalpeurs.com/img/cards-jp/promo-lecafig-p002.webp"
+        "current_price": 380,
+        "previous_price": 117,
+        "diff_eur": 263,
+        "diff_percent": 225,
+        "image_url": "https://scalpeurs.com/img/cards-jp/champ2024-p026.webp"
       }
     ],
     "baisses": [
