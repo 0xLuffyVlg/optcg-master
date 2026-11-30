@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T13:28:42.587Z",
-  "date_label": "dimanche 29 novembre",
+  "updated_at": "2026-11-30T15:34:45.620Z",
+  "date_label": "lundi 30 novembre",
   "all": {
     "hausses": [
       {
@@ -81,19 +81,19 @@
         "image_url": "https://scalpeurs.com/img/cards-jp/op09-p148.webp"
       },
       {
-        "id": "en-op01-OP01-003-2-6",
-        "card_code": "OP01-003",
-        "name": "Monkey.D.Luffy",
-        "variant_label": "Version 2",
-        "subtitle": "OP01-003 · Version 2",
-        "rarity": "L",
-        "language": "en",
-        "flag_url": "/media/flag-en.png",
-        "current_price": 897,
-        "previous_price": 5283,
-        "diff_eur": -4386,
-        "diff_percent": -83,
-        "image_url": "https://scalpeurs.com/img/cards-en/op01-p006.webp"
+        "id": "jp-op17-OP17-118-3-156",
+        "card_code": "OP17-118",
+        "name": "Rocks.D.Xebec",
+        "variant_label": "Rocks D. Xebec (Alternate Art)",
+        "subtitle": "OP17-118 · Rocks D. Xebec (Alternate Art)",
+        "rarity": "SEC",
+        "language": "jp",
+        "flag_url": "/media/flag-jp.png",
+        "current_price": 3000,
+        "previous_price": 7430,
+        "diff_eur": -4430,
+        "diff_percent": -59.6,
+        "image_url": "https://scalpeurs.com/img/cards-jp/op17-p156.webp"
       }
     ]
   },
@@ -170,10 +170,10 @@
         "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 3400,
+        "current_price": 3300,
         "previous_price": 7430,
-        "diff_eur": -4030,
-        "diff_percent": -54.2,
+        "diff_eur": -4130,
+        "diff_percent": -55.6,
         "image_url": "https://scalpeurs.com/img/cards-fr/op17-p156.webp"
       },
       {
@@ -377,10 +377,10 @@
         "rarity": "SEC",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 3195,
+        "current_price": 3000,
         "previous_price": 7430,
-        "diff_eur": -4235,
-        "diff_percent": -57,
+        "diff_eur": -4430,
+        "diff_percent": -59.6,
         "image_url": "https://scalpeurs.com/img/cards-jp/op17-p156.webp"
       }
     ]
