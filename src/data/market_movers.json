@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T15:34:45.620Z",
-  "date_label": "lundi 30 novembre",
+  "updated_at": "2026-12-01T22:44:46.916Z",
+  "date_label": "mardi 1 décembre",
   "all": {
     "hausses": [
       {
@@ -155,10 +155,10 @@
         "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 2000,
+        "current_price": 2500,
         "previous_price": 6752,
-        "diff_eur": -4752,
-        "diff_percent": -70.4,
+        "diff_eur": -4252,
+        "diff_percent": -63,
         "image_url": "https://scalpeurs.com/img/cards-fr/op11-p150.webp"
       },
       {
@@ -170,10 +170,10 @@
         "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 3300,
+        "current_price": 3700,
         "previous_price": 7430,
-        "diff_eur": -4130,
-        "diff_percent": -55.6,
+        "diff_eur": -3730,
+        "diff_percent": -50.2,
         "image_url": "https://scalpeurs.com/img/cards-fr/op17-p156.webp"
       },
       {
@@ -322,19 +322,19 @@
         "image_url": "https://scalpeurs.com/img/cards-jp/champ2023-p003.webp"
       },
       {
-        "id": "jp-champ2024-OP09-069-reg-26",
-        "card_code": "OP09-069",
-        "name": "Trafalgar Law",
-        "variant_label": "Trafalgar Law",
-        "subtitle": "OP09-069 · Trafalgar Law",
+        "id": "jp-op16-OP16-073-3-94",
+        "card_code": "OP16-073",
+        "name": "Borsalino",
+        "variant_label": "Manga Rare 👑",
+        "subtitle": "OP16-073 · Manga Rare 👑",
         "rarity": "R",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 380,
-        "previous_price": 117,
-        "diff_eur": 263,
-        "diff_percent": 225,
-        "image_url": "https://scalpeurs.com/img/cards-jp/champ2024-p026.webp"
+        "current_price": 1000,
+        "previous_price": 822,
+        "diff_eur": 178,
+        "diff_percent": 21.6,
+        "image_url": "https://scalpeurs.com/img/cards-jp/op16-p094.webp"
       }
     ],
     "baisses": [
