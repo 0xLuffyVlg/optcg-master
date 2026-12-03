@@ -1,23 +1,8 @@
 {
-  "updated_at": "2026-12-01T22:44:46.916Z",
-  "date_label": "mardi 1 décembre",
+  "updated_at": "2026-12-03T03:55:05.685Z",
+  "date_label": "jeudi 3 décembre",
   "all": {
     "hausses": [
-      {
-        "id": "en-op11-OP05-119-9-149",
-        "card_code": "OP05-119",
-        "name": "Monkey.D.Luffy",
-        "variant_label": "Version 9",
-        "subtitle": "OP05-119 · Version 9",
-        "rarity": "SEC",
-        "language": "en",
-        "flag_url": "/media/flag-en.png",
-        "current_price": 9990,
-        "previous_price": 6328,
-        "diff_eur": 3662,
-        "diff_percent": 57.9,
-        "image_url": "https://scalpeurs.com/img/cards-en/op11-p149.webp"
-      },
       {
         "id": "en-champ2025-OP07-119-reg-6",
         "card_code": "OP07-119",
@@ -47,6 +32,21 @@
         "diff_eur": 2337,
         "diff_percent": 140.5,
         "image_url": "https://scalpeurs.com/img/cards-en/pack-championship-p051.webp"
+      },
+      {
+        "id": "en-eb02-OP05-060-5-83",
+        "card_code": "OP05-060",
+        "name": "Monkey.D.Luffy",
+        "variant_label": "Version 5",
+        "subtitle": "OP05-060 · Version 5",
+        "rarity": "L",
+        "language": "en",
+        "flag_url": "/media/flag-en.png",
+        "current_price": 5800,
+        "previous_price": 3542,
+        "diff_eur": 2258,
+        "diff_percent": 63.7,
+        "image_url": "https://scalpeurs.com/img/cards-en/eb02-p083.webp"
       }
     ],
     "baisses": [
@@ -81,24 +81,39 @@
         "image_url": "https://scalpeurs.com/img/cards-jp/op09-p148.webp"
       },
       {
-        "id": "jp-op17-OP17-118-3-156",
+        "id": "fr-op17-OP17-118-3-156",
         "card_code": "OP17-118",
-        "name": "Rocks.D.Xebec",
-        "variant_label": "Rocks D. Xebec (Alternate Art)",
-        "subtitle": "OP17-118 · Rocks D. Xebec (Alternate Art)",
+        "name": "Rocks D. Xebec",
+        "variant_label": "Version 3",
+        "subtitle": "OP17-118 · Version 3",
         "rarity": "SEC",
-        "language": "jp",
-        "flag_url": "/media/flag-jp.png",
-        "current_price": 3000,
+        "language": "fr",
+        "flag_url": "/media/flag-fr.png",
+        "current_price": 2900,
         "previous_price": 7430,
-        "diff_eur": -4430,
-        "diff_percent": -59.6,
-        "image_url": "https://scalpeurs.com/img/cards-jp/op17-p156.webp"
+        "diff_eur": -4530,
+        "diff_percent": -61,
+        "image_url": "https://scalpeurs.com/img/cards-fr/op17-p156.webp"
       }
     ]
   },
   "fr": {
     "hausses": [
+      {
+        "id": "fr-op09-OP09-004-3-9",
+        "card_code": "OP09-004",
+        "name": "Shanks",
+        "variant_label": "Special Card (SP) ⭐",
+        "subtitle": "OP09-004 · Special Card (SP) ⭐",
+        "rarity": "SP",
+        "language": "fr",
+        "flag_url": "/media/flag-fr.png",
+        "current_price": 2999,
+        "previous_price": 1764,
+        "diff_eur": 1235,
+        "diff_percent": 70,
+        "image_url": "https://scalpeurs.com/img/cards-fr/op09-p009.webp"
+      },
       {
         "id": "fr-eb02-EB01-001-3-103",
         "card_code": "EB01-001",
@@ -128,21 +143,6 @@
         "diff_eur": 572,
         "diff_percent": 133.6,
         "image_url": "https://scalpeurs.com/img/cards-fr/eb02-p102.webp"
-      },
-      {
-        "id": "fr-eb02-OP05-098-3-84",
-        "card_code": "OP05-098",
-        "name": "Ener",
-        "variant_label": "Enel (Sound Loader Vol. 2)",
-        "subtitle": "OP05-098 · Enel (Sound Loader Vol. 2)",
-        "rarity": "L",
-        "language": "fr",
-        "flag_url": "/media/flag-fr.png",
-        "current_price": 1200,
-        "previous_price": 643,
-        "diff_eur": 557,
-        "diff_percent": 86.7,
-        "image_url": "https://scalpeurs.com/img/cards-fr/eb02-p084.webp"
       }
     ],
     "baisses": [
@@ -155,10 +155,10 @@
         "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 2500,
+        "current_price": 2000,
         "previous_price": 6752,
-        "diff_eur": -4252,
-        "diff_percent": -63,
+        "diff_eur": -4752,
+        "diff_percent": -70.4,
         "image_url": "https://scalpeurs.com/img/cards-fr/op11-p150.webp"
       },
       {
@@ -170,10 +170,10 @@
         "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 3700,
+        "current_price": 2900,
         "previous_price": 7430,
-        "diff_eur": -3730,
-        "diff_percent": -50.2,
+        "diff_eur": -4530,
+        "diff_percent": -61,
         "image_url": "https://scalpeurs.com/img/cards-fr/op17-p156.webp"
       },
       {
@@ -195,21 +195,6 @@
   },
   "en": {
     "hausses": [
-      {
-        "id": "en-op11-OP05-119-9-149",
-        "card_code": "OP05-119",
-        "name": "Monkey.D.Luffy",
-        "variant_label": "Version 9",
-        "subtitle": "OP05-119 · Version 9",
-        "rarity": "SEC",
-        "language": "en",
-        "flag_url": "/media/flag-en.png",
-        "current_price": 9990,
-        "previous_price": 6328,
-        "diff_eur": 3662,
-        "diff_percent": 57.9,
-        "image_url": "https://scalpeurs.com/img/cards-en/op11-p149.webp"
-      },
       {
         "id": "en-champ2025-OP07-119-reg-6",
         "card_code": "OP07-119",
@@ -239,6 +224,21 @@
         "diff_eur": 2337,
         "diff_percent": 140.5,
         "image_url": "https://scalpeurs.com/img/cards-en/pack-championship-p051.webp"
+      },
+      {
+        "id": "en-eb02-OP05-060-5-83",
+        "card_code": "OP05-060",
+        "name": "Monkey.D.Luffy",
+        "variant_label": "Version 5",
+        "subtitle": "OP05-060 · Version 5",
+        "rarity": "L",
+        "language": "en",
+        "flag_url": "/media/flag-en.png",
+        "current_price": 5800,
+        "previous_price": 3542,
+        "diff_eur": 2258,
+        "diff_percent": 63.7,
+        "image_url": "https://scalpeurs.com/img/cards-en/eb02-p083.webp"
       }
     ],
     "baisses": [
@@ -322,19 +322,19 @@
         "image_url": "https://scalpeurs.com/img/cards-jp/champ2023-p003.webp"
       },
       {
-        "id": "jp-op16-OP16-073-3-94",
-        "card_code": "OP16-073",
-        "name": "Borsalino",
-        "variant_label": "Manga Rare 👑",
-        "subtitle": "OP16-073 · Manga Rare 👑",
-        "rarity": "R",
+        "id": "jp-anniv-cn2-OP07-051-2-12",
+        "card_code": "OP07-051",
+        "name": "Boa Hancock",
+        "variant_label": "Version 2",
+        "subtitle": "OP07-051 · Version 2",
+        "rarity": "SR",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 1000,
-        "previous_price": 822,
-        "diff_eur": 178,
-        "diff_percent": 21.6,
-        "image_url": "https://scalpeurs.com/img/cards-jp/op16-p094.webp"
+        "current_price": 299,
+        "previous_price": 134,
+        "diff_eur": 165,
+        "diff_percent": 123.8,
+        "image_url": "https://scalpeurs.com/img/cards-jp/anniv-cn2-p012.webp"
       }
     ],
     "baisses": [
