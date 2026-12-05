@@ -1,23 +1,8 @@
 {
-  "updated_at": "2026-12-04T05:18:05.222Z",
-  "date_label": "vendredi 4 décembre",
+  "updated_at": "2026-12-05T13:26:27.221Z",
+  "date_label": "samedi 5 décembre",
   "all": {
     "hausses": [
-      {
-        "id": "en-op11-OP05-119-9-149",
-        "card_code": "OP05-119",
-        "name": "Monkey.D.Luffy",
-        "variant_label": "Version 9",
-        "subtitle": "OP05-119 · Version 9",
-        "rarity": "SEC",
-        "language": "en",
-        "flag_url": "/media/flag-en.png",
-        "current_price": 9990,
-        "previous_price": 6328,
-        "diff_eur": 3662,
-        "diff_percent": 57.9,
-        "image_url": "https://scalpeurs.com/img/cards-en/op11-p149.webp"
-      },
       {
         "id": "en-champ2025-OP07-119-reg-6",
         "card_code": "OP07-119",
@@ -47,6 +32,21 @@
         "diff_eur": 2337,
         "diff_percent": 140.5,
         "image_url": "https://scalpeurs.com/img/cards-en/pack-championship-p051.webp"
+      },
+      {
+        "id": "en-eb02-OP05-060-5-83",
+        "card_code": "OP05-060",
+        "name": "Monkey.D.Luffy",
+        "variant_label": "Version 5",
+        "subtitle": "OP05-060 · Version 5",
+        "rarity": "L",
+        "language": "en",
+        "flag_url": "/media/flag-en.png",
+        "current_price": 5800,
+        "previous_price": 3542,
+        "diff_eur": 2258,
+        "diff_percent": 63.7,
+        "image_url": "https://scalpeurs.com/img/cards-en/eb02-p083.webp"
       }
     ],
     "baisses": [
@@ -185,31 +185,16 @@
         "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 2100,
+        "current_price": 1900,
         "previous_price": 4662,
-        "diff_eur": -2562,
-        "diff_percent": -55,
+        "diff_eur": -2762,
+        "diff_percent": -59.2,
         "image_url": "https://scalpeurs.com/img/cards-fr/eb02-p079.webp"
       }
     ]
   },
   "en": {
     "hausses": [
-      {
-        "id": "en-op11-OP05-119-9-149",
-        "card_code": "OP05-119",
-        "name": "Monkey.D.Luffy",
-        "variant_label": "Version 9",
-        "subtitle": "OP05-119 · Version 9",
-        "rarity": "SEC",
-        "language": "en",
-        "flag_url": "/media/flag-en.png",
-        "current_price": 9990,
-        "previous_price": 6328,
-        "diff_eur": 3662,
-        "diff_percent": 57.9,
-        "image_url": "https://scalpeurs.com/img/cards-en/op11-p149.webp"
-      },
       {
         "id": "en-champ2025-OP07-119-reg-6",
         "card_code": "OP07-119",
@@ -239,6 +224,21 @@
         "diff_eur": 2337,
         "diff_percent": 140.5,
         "image_url": "https://scalpeurs.com/img/cards-en/pack-championship-p051.webp"
+      },
+      {
+        "id": "en-eb02-OP05-060-5-83",
+        "card_code": "OP05-060",
+        "name": "Monkey.D.Luffy",
+        "variant_label": "Version 5",
+        "subtitle": "OP05-060 · Version 5",
+        "rarity": "L",
+        "language": "en",
+        "flag_url": "/media/flag-en.png",
+        "current_price": 5800,
+        "previous_price": 3542,
+        "diff_eur": 2258,
+        "diff_percent": 63.7,
+        "image_url": "https://scalpeurs.com/img/cards-en/eb02-p083.webp"
       }
     ],
     "baisses": [
@@ -281,10 +281,10 @@
         "rarity": "SEC",
         "language": "en",
         "flag_url": "/media/flag-en.png",
-        "current_price": 4730,
+        "current_price": 4700,
         "previous_price": 7430,
-        "diff_eur": -2700,
-        "diff_percent": -36.3,
+        "diff_eur": -2730,
+        "diff_percent": -36.7,
         "image_url": "https://scalpeurs.com/img/cards-en/op17-p156.webp"
       }
     ]
