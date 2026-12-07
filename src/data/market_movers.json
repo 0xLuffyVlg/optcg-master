@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T13:36:20.581Z",
-  "date_label": "dimanche 6 décembre",
+  "updated_at": "2026-12-07T15:30:48.858Z",
+  "date_label": "lundi 7 décembre",
   "all": {
     "hausses": [
       {
@@ -130,19 +130,19 @@
         "image_url": "https://scalpeurs.com/img/cards-fr/eb02-p103.webp"
       },
       {
-        "id": "fr-eb02-OP08-098-3-102",
-        "card_code": "OP08-098",
-        "name": "Calgara",
-        "variant_label": "Special Card (SP) ⭐",
-        "subtitle": "OP08-098 · Special Card (SP) ⭐",
-        "rarity": "L",
+        "id": "fr-prb01-OP05-119-6-197",
+        "card_code": "OP05-119",
+        "name": "Monkey D. Luffy",
+        "variant_label": "Monkey.D.Luffy (OP05-119) (Alternate Art)",
+        "subtitle": "OP05-119 · Monkey.D.Luffy (OP05-119) (Alternate Art)",
+        "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 1000,
-        "previous_price": 428,
-        "diff_eur": 572,
-        "diff_percent": 133.6,
-        "image_url": "https://scalpeurs.com/img/cards-fr/eb02-p102.webp"
+        "current_price": 7000,
+        "previous_price": 6121,
+        "diff_eur": 879,
+        "diff_percent": 14.4,
+        "image_url": "https://scalpeurs.com/img/cards-fr/prb01-p197.webp"
       }
     ],
     "baisses": [
@@ -185,10 +185,10 @@
         "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 1900,
+        "current_price": 1599,
         "previous_price": 4662,
-        "diff_eur": -2762,
-        "diff_percent": -59.2,
+        "diff_eur": -3063,
+        "diff_percent": -65.7,
         "image_url": "https://scalpeurs.com/img/cards-fr/eb02-p079.webp"
       }
     ]
@@ -258,6 +258,21 @@
         "image_url": "https://scalpeurs.com/img/cards-en/op01-p006.webp"
       },
       {
+        "id": "en-op17-OP17-118-3-156",
+        "card_code": "OP17-118",
+        "name": "Rocks.D.Xebec",
+        "variant_label": "Rocks D. Xebec (Alternate Art)",
+        "subtitle": "OP17-118 · Rocks D. Xebec (Alternate Art)",
+        "rarity": "SEC",
+        "language": "en",
+        "flag_url": "/media/flag-en.png",
+        "current_price": 4299,
+        "previous_price": 7430,
+        "diff_eur": -3131,
+        "diff_percent": -42.1,
+        "image_url": "https://scalpeurs.com/img/cards-en/op17-p156.webp"
+      },
+      {
         "id": "en-op05-OP05-119-3-146",
         "card_code": "OP05-119",
         "name": "Monkey.D.Luffy",
@@ -271,21 +286,6 @@
         "diff_eur": -3004,
         "diff_percent": -29.5,
         "image_url": "https://scalpeurs.com/img/cards-en/op05-p146.webp"
-      },
-      {
-        "id": "en-op17-OP17-118-3-156",
-        "card_code": "OP17-118",
-        "name": "Rocks.D.Xebec",
-        "variant_label": "Rocks D. Xebec (Alternate Art)",
-        "subtitle": "OP17-118 · Rocks D. Xebec (Alternate Art)",
-        "rarity": "SEC",
-        "language": "en",
-        "flag_url": "/media/flag-en.png",
-        "current_price": 4700,
-        "previous_price": 7430,
-        "diff_eur": -2730,
-        "diff_percent": -36.7,
-        "image_url": "https://scalpeurs.com/img/cards-en/op17-p156.webp"
       }
     ]
   },

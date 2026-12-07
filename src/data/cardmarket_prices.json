@@ -89,7 +89,7 @@
   },
   "EB02-061": {
     "idProduct": 808171,
-    "trend_eur": 9,
+    "trend_eur": 8,
     "low_eur": 4,
     "avg_eur": 6.93,
     "foil_trend_eur": 0,
@@ -1001,7 +1001,7 @@
   },
   "PRB02-001": {
     "idProduct": 0,
-    "trend_eur": 1,
+    "trend_eur": 0.02,
     "low_eur": 2.38,
     "avg_eur": 6.33,
     "foil_trend_eur": 0,
@@ -2433,9 +2433,9 @@
   },
   "EB03-024": {
     "idProduct": 858302,
-    "trend_eur": 15,
+    "trend_eur": 16,
     "low_eur": 4.4,
-    "avg_eur": 15,
+    "avg_eur": 16,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/fr/OnePiece/Products/Singles/Heroines-Edition/Nefeltari-Vivi-EB03-024-V1?language=2"
   },
@@ -2729,7 +2729,7 @@
   },
   "EB03-061": {
     "idProduct": 858354,
-    "trend_eur": 4.2,
+    "trend_eur": 3,
     "low_eur": 4.96,
     "avg_eur": 6.62,
     "foil_trend_eur": 0,
@@ -2809,9 +2809,9 @@
   },
   "EB02-006": {
     "idProduct": 808101,
-    "trend_eur": 2,
+    "trend_eur": 1.99,
     "low_eur": 3,
-    "avg_eur": 2,
+    "avg_eur": 1.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/fr/OnePiece/Products/Singles/Anime-25th-Collection/Yamato-EB02-006-V1"
   },
@@ -2897,7 +2897,7 @@
   },
   "EB02-017": {
     "idProduct": 808116,
-    "trend_eur": 10.49,
+    "trend_eur": 9,
     "low_eur": 6.78,
     "avg_eur": 9.18,
     "foil_trend_eur": 0,
@@ -2969,7 +2969,7 @@
   },
   "EB02-026": {
     "idProduct": 808127,
-    "trend_eur": 2,
+    "trend_eur": 1.99,
     "low_eur": 1.49,
     "avg_eur": 5.06,
     "foil_trend_eur": 0,
@@ -3177,7 +3177,7 @@
   },
   "EB02-052": {
     "idProduct": 808159,
-    "trend_eur": 5.99,
+    "trend_eur": 5,
     "low_eur": 5,
     "avg_eur": 5.79,
     "foil_trend_eur": 0,
@@ -4745,7 +4745,7 @@
   },
   "OP17-118": {
     "idProduct": 904145,
-    "trend_eur": 9.5,
+    "trend_eur": 9.49,
     "low_eur": 12,
     "avg_eur": 23.82,
     "foil_trend_eur": 0,
@@ -4753,7 +4753,7 @@
   },
   "OP17-119": {
     "idProduct": 904148,
-    "trend_eur": 6.5,
+    "trend_eur": 6.99,
     "low_eur": 17,
     "avg_eur": 25.52,
     "foil_trend_eur": 0,
@@ -4801,9 +4801,9 @@
   },
   "P-084": {
     "idProduct": 804533,
-    "trend_eur": 103.99,
+    "trend_eur": 103,
     "low_eur": 130,
-    "avg_eur": 103.99,
+    "avg_eur": 103,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-084"
   },
@@ -5281,7 +5281,7 @@
   },
   "OP16-056": {
     "idProduct": 890438,
-    "trend_eur": 10,
+    "trend_eur": 9,
     "low_eur": 4,
     "avg_eur": 4.23,
     "foil_trend_eur": 0,
@@ -5801,7 +5801,7 @@
   },
   "OP11-067": {
     "idProduct": 817433,
-    "trend_eur": 1.99,
+    "trend_eur": 1.5,
     "low_eur": 3.5,
     "avg_eur": 72.19,
     "foil_trend_eur": 0,
@@ -6673,7 +6673,7 @@
   },
   "OP15-078": {
     "idProduct": 875085,
-    "trend_eur": 20,
+    "trend_eur": 19.9,
     "low_eur": 17.9,
     "avg_eur": 18.23,
     "foil_trend_eur": 0,
@@ -6993,7 +6993,7 @@
   },
   "OP15-118": {
     "idProduct": 875134,
-    "trend_eur": 10,
+    "trend_eur": 9.5,
     "low_eur": 12,
     "avg_eur": 13.69,
     "foil_trend_eur": 0,
@@ -7001,9 +7001,9 @@
   },
   "OP15-119": {
     "idProduct": 875137,
-    "trend_eur": 5.5,
+    "trend_eur": 5.98,
     "low_eur": 8,
-    "avg_eur": 5.5,
+    "avg_eur": 5.98,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/fr/OnePiece/Products/Singles/Adventure-on-Kamis-Island/MonkeyDLuffy-OP15-119-V1?language=2"
   },
@@ -7041,9 +7041,9 @@
   },
   "P-105": {
     "idProduct": 854585,
-    "trend_eur": 65,
+    "trend_eur": 74,
     "low_eur": 78,
-    "avg_eur": 65,
+    "avg_eur": 74,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-105"
   },
@@ -8057,7 +8057,7 @@
   },
   "OP14-096": {
     "idProduct": 861916,
-    "trend_eur": 4.98,
+    "trend_eur": 5,
     "low_eur": 6,
     "avg_eur": 6.58,
     "foil_trend_eur": 0,
@@ -8177,7 +8177,7 @@
   },
   "OP14-112": {
     "idProduct": 861936,
-    "trend_eur": 1.92,
+    "trend_eur": 1.95,
     "low_eur": 1.8,
     "avg_eur": 3.58,
     "foil_trend_eur": 0,
@@ -9201,7 +9201,7 @@
   },
   "OP13-118": {
     "idProduct": 845671,
-    "trend_eur": 7,
+    "trend_eur": 6.98,
     "low_eur": 9,
     "avg_eur": 13.69,
     "foil_trend_eur": 0,
@@ -9369,7 +9369,7 @@
   },
   "OP12-015": {
     "idProduct": 830241,
-    "trend_eur": 2.89,
+    "trend_eur": 2.5,
     "low_eur": 4.98,
     "avg_eur": 5.71,
     "foil_trend_eur": 0,
@@ -10225,7 +10225,7 @@
   },
   "ST18-004": {
     "idProduct": 794663,
-    "trend_eur": 1.39,
+    "trend_eur": 2.5,
     "low_eur": 0.99,
     "avg_eur": 1.32,
     "foil_trend_eur": 0,
@@ -15721,7 +15721,7 @@
   },
   "OP02-120": {
     "idProduct": 696343,
-    "trend_eur": 2.4,
+    "trend_eur": 2,
     "low_eur": 4,
     "avg_eur": 7.34,
     "foil_trend_eur": 0,
@@ -17217,9 +17217,9 @@
   },
   "OP03-099": {
     "idProduct": 719396,
-    "trend_eur": 1.69,
+    "trend_eur": 1.72,
     "low_eur": 0.15,
-    "avg_eur": 1.69,
+    "avg_eur": 1.72,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/fr/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Katakuri-OP03-099-V1"
   },
@@ -19137,7 +19137,7 @@
   },
   "ST34-003": {
     "idProduct": 900537,
-    "trend_eur": 2,
+    "trend_eur": 1.99,
     "low_eur": 3.49,
     "avg_eur": 3.61,
     "foil_trend_eur": 0,
@@ -19297,7 +19297,7 @@
   },
   "ST30-001": {
     "idProduct": 884714,
-    "trend_eur": 1.5,
+    "trend_eur": 1.65,
     "low_eur": 1.98,
     "avg_eur": 4.06,
     "foil_trend_eur": 0,
@@ -19697,9 +19697,9 @@
   },
   "ST25-003": {
     "idProduct": 829139,
-    "trend_eur": 4.9,
+    "trend_eur": 4,
     "low_eur": 0.71,
-    "avg_eur": 4.9,
+    "avg_eur": 4,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/fr/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Crocodile-Mihawk-ST25-003?language=2"
   },
@@ -19753,7 +19753,7 @@
   },
   "ST23-001": {
     "idProduct": 829107,
-    "trend_eur": 6,
+    "trend_eur": 5.99,
     "low_eur": 7,
     "avg_eur": 10.76,
     "foil_trend_eur": 0,
@@ -20273,7 +20273,7 @@
   },
   "ST14-001": {
     "idProduct": 782361,
-    "trend_eur": 4.95,
+    "trend_eur": 4.94,
     "low_eur": 3.9,
     "avg_eur": 5.14,
     "foil_trend_eur": 0,
@@ -20577,7 +20577,7 @@
   },
   "ST10-002": {
     "idProduct": 744748,
-    "trend_eur": 6.48,
+    "trend_eur": 4,
     "low_eur": 9.5,
     "avg_eur": 12.01,
     "foil_trend_eur": 0,
@@ -20793,7 +20793,7 @@
   },
   "ST08-001": {
     "idProduct": 727572,
-    "trend_eur": 3,
+    "trend_eur": 3.5,
     "low_eur": 2.9,
     "avg_eur": 3.68,
     "foil_trend_eur": 0,
@@ -21585,7 +21585,7 @@
   },
   "ST01-001": {
     "idProduct": 690965,
-    "trend_eur": 3.5,
+    "trend_eur": 2.8,
     "low_eur": 4.49,
     "avg_eur": 675.43,
     "foil_trend_eur": 0,
@@ -21745,9 +21745,9 @@
   },
   "P-009": {
     "idProduct": 691240,
-    "trend_eur": 10,
+    "trend_eur": 8.99,
     "low_eur": 10,
-    "avg_eur": 10,
+    "avg_eur": 8.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-009"
   },
@@ -21841,9 +21841,9 @@
   },
   "P-022": {
     "idProduct": 692220,
-    "trend_eur": 14.99,
+    "trend_eur": 14.5,
     "low_eur": 17.5,
-    "avg_eur": 14.99,
+    "avg_eur": 14.5,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-022"
   },
@@ -21897,9 +21897,9 @@
   },
   "P-031": {
     "idProduct": 692225,
-    "trend_eur": 8,
+    "trend_eur": 7.99,
     "low_eur": 7,
-    "avg_eur": 8,
+    "avg_eur": 7.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-031"
   },
@@ -21921,17 +21921,17 @@
   },
   "P-034": {
     "idProduct": 696721,
-    "trend_eur": 10,
+    "trend_eur": 9.99,
     "low_eur": 8,
-    "avg_eur": 10,
+    "avg_eur": 9.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-034"
   },
   "P-035": {
     "idProduct": 704113,
-    "trend_eur": 15,
+    "trend_eur": 14.99,
     "low_eur": 10,
-    "avg_eur": 15,
+    "avg_eur": 14.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-035"
   },
@@ -21945,9 +21945,9 @@
   },
   "P-037": {
     "idProduct": 719925,
-    "trend_eur": 4.9,
+    "trend_eur": 4.8,
     "low_eur": 7.89,
-    "avg_eur": 4.9,
+    "avg_eur": 4.8,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-037"
   },
@@ -21969,9 +21969,9 @@
   },
   "P-043": {
     "idProduct": 731466,
-    "trend_eur": 5,
+    "trend_eur": 5.5,
     "low_eur": 8,
-    "avg_eur": 5,
+    "avg_eur": 5.5,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-043"
   },
@@ -22073,9 +22073,9 @@
   },
   "P-071": {
     "idProduct": 788386,
-    "trend_eur": 3.9,
+    "trend_eur": 4.9,
     "low_eur": 3.99,
-    "avg_eur": 3.9,
+    "avg_eur": 4.9,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-071"
   },
@@ -22105,9 +22105,9 @@
   },
   "P-091": {
     "idProduct": 833910,
-    "trend_eur": 650,
+    "trend_eur": 629.99,
     "low_eur": 699.99,
-    "avg_eur": 650,
+    "avg_eur": 629.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-091"
   },
@@ -22193,9 +22193,9 @@
   },
   "P-110": {
     "idProduct": 847921,
-    "trend_eur": 1.89,
+    "trend_eur": 2,
     "low_eur": 3.79,
-    "avg_eur": 1.89,
+    "avg_eur": 2,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-110"
   },
@@ -22265,17 +22265,17 @@
   },
   "P-072": {
     "idProduct": 804825,
-    "trend_eur": 7.9,
+    "trend_eur": 7,
     "low_eur": 9.44,
-    "avg_eur": 7.9,
+    "avg_eur": 7,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-072"
   },
   "P-093": {
     "idProduct": 866569,
-    "trend_eur": 60,
+    "trend_eur": 35,
     "low_eur": 0,
-    "avg_eur": 60,
+    "avg_eur": 35,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-093"
   },
@@ -22313,9 +22313,9 @@
   },
   "P-066": {
     "idProduct": 764457,
-    "trend_eur": 79.99,
+    "trend_eur": 79.89,
     "low_eur": 102,
-    "avg_eur": 79.99,
+    "avg_eur": 79.89,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-066"
   },
@@ -22393,9 +22393,9 @@
   },
   "P-116": {
     "idProduct": 865642,
-    "trend_eur": 2.99,
+    "trend_eur": 2.9,
     "low_eur": 4.99,
-    "avg_eur": 2.99,
+    "avg_eur": 2.9,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-116"
   },
@@ -22529,9 +22529,9 @@
   },
   "P-152": {
     "idProduct": 901255,
-    "trend_eur": 1.47,
+    "trend_eur": 1.79,
     "low_eur": 3.48,
-    "avg_eur": 1.47,
+    "avg_eur": 1.79,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-152"
   },
@@ -24641,9 +24641,9 @@
   },
   "P-163": {
     "idProduct": 0,
-    "trend_eur": 39,
+    "trend_eur": 35.89,
     "low_eur": 350,
-    "avg_eur": 39,
+    "avg_eur": 35.89,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-163"
   },
@@ -24673,9 +24673,9 @@
   },
   "OP18-003": {
     "idProduct": 0,
-    "trend_eur": 35,
+    "trend_eur": 30,
     "low_eur": 0,
-    "avg_eur": 35,
+    "avg_eur": 30,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=OP18-003"
   },
