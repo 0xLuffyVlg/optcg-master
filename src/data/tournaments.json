@@ -1,5 +1,131 @@
 [
   {
+    "id": "op18-eng-3-mxex94hh-dmm9",
+    "tournament_name": "TC",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "Europe",
+    "host": "Utrecht",
+    "player_name": "Michael BA",
+    "deck_name": "Franky",
+    "deck_type": "OP18-021",
+    "placement_str": "1st (9-0)",
+    "placement": 1,
+    "score": {
+      "wins": 9,
+      "losses": 0,
+      "matches": 9,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP18-021a4nOP18-061a3nEB02-035a2nOP18-072a2nEB02-061a4nEB02-017a3nPRB02-005a4nOP18-027a4nOP18-034a4nOP15-078a3nOP09-078a4nOP18-075a4nOP18-076a2nOP18-077a3nOP18-078a4nOP18-038",
+    "tournament_results": [
+      {
+        "player_name": "Michael BA",
+        "deck_type": "OP18-021",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-021:1,OP18-061:4,EB02-035:3,OP18-072:2,EB02-061:2,EB02-017:4,PRB02-005:3,OP18-027:4,OP18-034:4,OP15-078:4,OP09-078:3,OP18-075:4,OP18-076:4,OP18-077:2,OP18-078:3,OP18-038:4&type=optcg"
+        ],
+        "country": "Europe",
+        "host": "Utrecht",
+        "placement_str": "1st (9-0)",
+        "score": {
+          "wins": 9,
+          "losses": 0,
+          "matches": 9,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-13-mxex94hh-7al4",
+    "tournament_name": "SB",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "Australia",
+    "host": "Nakama Collectibles",
+    "player_name": "Ricky (Xaxa)",
+    "deck_name": "Buggy",
+    "deck_type": "OP16-041",
+    "placement_str": "1st (4-0)",
+    "placement": 1,
+    "score": {
+      "wins": 4,
+      "losses": 0,
+      "matches": 4,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP16-041a4nEB05-025a3nOP16-055a2nOP18-051a4nOP18-054a2nEB05-028a4nOP16-045a4nOP16-056a3nOP16-048a4nOP16-042a4nOP16-042a4nOP16-042a4nOP16-042a2nOP16-042a2nOP18-048a2nOP18-046a2nOP07-056",
+    "tournament_results": [
+      {
+        "player_name": "Ricky (Xaxa)",
+        "deck_type": "OP16-041",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP16-041:1,EB05-025:4,OP16-055:3,OP18-051:2,OP18-054:4,EB05-028:2,OP16-045:4,OP16-056:4,OP16-048:3,OP16-042:4,OP16-042:4,OP16-042:4,OP16-042:4,OP16-042:2,OP18-048:2,OP18-046:2,OP07-056:2&type=optcg"
+        ],
+        "country": "Australia",
+        "host": "Nakama Collectibles",
+        "placement_str": "1st (4-0)",
+        "score": {
+          "wins": 4,
+          "losses": 0,
+          "matches": 4,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-14-mxex94hh-9szp",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent(768)",
+    "player_name": "MiserysTCG",
+    "deck_name": "Saint gunko",
+    "deck_type": "OP18-060",
+    "placement_str": "1st (9-0)",
+    "placement": 1,
+    "score": {
+      "wins": 9,
+      "losses": 0,
+      "matches": 9,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Black",
+    "deck_composition_raw": "1nOP18-060a4nOP18-084a4nOP18-085a1nEB05-046a4nOP18-083a1nOP13-091a3nOP18-088a4nOP18-119a4nOP18-093a1nOP18-093a1nEB05-034a4nOP17-074a3nOP18-064a1nOP14-069a1nOP18-065a4nOP18-096a3nOP15-078a3nOP05-077a4nOP18-097",
+    "tournament_results": [
+      {
+        "player_name": "MiserysTCG",
+        "deck_type": "OP18-060",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-060:1,OP18-084:4,OP18-085:4,EB05-046:1,OP18-083:4,OP13-091:1,OP18-088:3,OP18-119:4,OP18-093:4,OP18-093:1,EB05-034:1,OP17-074:4,OP18-064:3,OP14-069:1,OP18-065:1,OP18-096:4,OP15-078:3,OP05-077:3,OP18-097:4&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent(768)",
+        "placement_str": "1st (9-0)",
+        "score": {
+          "wins": 9,
+          "losses": 0,
+          "matches": 9,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
     "id": "op18-jp-1-mxdigb1n-aibz",
     "tournament_name": "FS",
     "source_name": "Japan EB05/OP18",
@@ -378,6 +504,174 @@
     ]
   },
   {
+    "id": "op18-jp-10-mxex94hg-humf",
+    "tournament_name": "Regional",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "JP",
+    "host": "Bandai",
+    "player_name": "Kyohe",
+    "deck_name": "Y Enel",
+    "deck_type": "OP05-098",
+    "placement_str": "2nd (10-2)",
+    "placement": 2,
+    "score": {
+      "wins": 10,
+      "losses": 2,
+      "matches": 12,
+      "winRate": 83.3
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Yellow",
+    "deck_composition_raw": "1nOP05-098a3nOP11-106a4nOP15-103a4nOP17-107a4nOP17-109a4nOP07-107a1nOP15-113a4nEB04-058a4nOP17-114a4nOP14-104a4nOP16-119a4nOP17-112a4nOP06-115a3nOP14-118a3nEB04-059",
+    "tournament_results": [
+      {
+        "player_name": "Kyohe",
+        "deck_type": "OP05-098",
+        "placement": 2,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP05-098:1,OP11-106:3,OP15-103:4,OP17-107:4,OP17-109:4,OP07-107:4,OP15-113:1,EB04-058:4,OP17-114:4,OP14-104:4,OP16-119:4,OP17-112:4,OP06-115:4,OP14-118:3,EB04-059:3&type=optcg"
+        ],
+        "country": "JP",
+        "host": "Bandai",
+        "placement_str": "2nd (10-2)",
+        "score": {
+          "wins": 10,
+          "losses": 2,
+          "matches": 12,
+          "winRate": 83.3
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-2-mxex94hh-6cqy",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "Europe",
+    "host": "Munich",
+    "player_name": "Antics",
+    "deck_name": "AcenLuffy",
+    "deck_type": "ST30-001",
+    "placement_str": "2nd Place",
+    "placement": 2,
+    "score": {
+      "wins": 4,
+      "losses": 1,
+      "matches": 5,
+      "winRate": 80
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Red",
+    "deck_composition_raw": "1nST30-001a4nOP01-016a2nEB04-002a4nOP12-015a4nST21-014a4nST31-001a4nEB02-017a3nPRB02-005a3nST30-012a4nOP04-016a4nST31-005a3nOP17-017a2nOP10-018a2nOP01-055a2nOP12-037a1nOP13-040a3nOP18-038a1nOP05-038",
+    "tournament_results": [
+      {
+        "player_name": "Antics",
+        "deck_type": "ST30-001",
+        "placement": 2,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=ST30-001:1,OP01-016:4,EB04-002:2,OP12-015:4,ST21-014:4,ST31-001:4,EB02-017:4,PRB02-005:3,ST30-012:3,OP04-016:4,ST31-005:4,OP17-017:3,OP10-018:2,OP01-055:2,OP12-037:2,OP13-040:1,OP18-038:3,OP05-038:1&type=optcg"
+        ],
+        "country": "Europe",
+        "host": "Munich",
+        "placement_str": "2nd Place",
+        "score": {
+          "wins": 4,
+          "losses": 1,
+          "matches": 5,
+          "winRate": 80
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-15-mxex94hh-3ppd",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent(768)",
+    "player_name": "Zhanjo",
+    "deck_name": "Y Spandam",
+    "deck_type": "OP18-079",
+    "placement_str": "2nd Place",
+    "placement": 2,
+    "score": {
+      "wins": 4,
+      "losses": 1,
+      "matches": 5,
+      "winRate": 80
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Yellow",
+    "deck_composition_raw": "1nOP18-079a4nOP18-105a4nOP17-109a3nEB05-051a4nOP12-112a2nOP18-109a4nOP17-114a4nOP18-100a3nOP18-103a1nOP18-098a4nOP18-099a1nOP18-104a1nOP18-106a1nOP18-111a1nOP18-112a3nOP16-119a4nOP18-113a2nOP17-112a2nOP18-116a2nOP18-117",
+    "tournament_results": [
+      {
+        "player_name": "Zhanjo",
+        "deck_type": "OP18-079",
+        "placement": 2,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-079:1,OP18-105:4,OP17-109:4,EB05-051:3,OP12-112:4,OP18-109:2,OP17-114:4,OP18-100:4,OP18-103:3,OP18-098:1,OP18-099:4,OP18-104:1,OP18-106:1,OP18-111:1,OP18-112:1,OP16-119:3,OP18-113:4,OP17-112:2,OP18-116:2,OP18-117:2&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent(768)",
+        "placement_str": "2nd Place",
+        "score": {
+          "wins": 4,
+          "losses": 1,
+          "matches": 5,
+          "winRate": 80
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-21-mxex94hh-0i7j",
+    "tournament_name": "TC",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent",
+    "player_name": "Kevin P",
+    "deck_name": "AcenLuffy",
+    "deck_type": "ST30-001",
+    "placement_str": "2nd (7-1)",
+    "placement": 2,
+    "score": {
+      "wins": 7,
+      "losses": 1,
+      "matches": 8,
+      "winRate": 87.5
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Red",
+    "deck_composition_raw": "1nST30-001a4nOP01-016a4nEB04-002a4nOP12-015a4nST21-014a4nST31-001a4nEB02-017a4nST30-012a4nOP04-016a2nOP12-018a4nST31-005a4nOP17-017a1nST21-017a2nOP12-037a3nOP13-040a2nOP18-038",
+    "tournament_results": [
+      {
+        "player_name": "Kevin P",
+        "deck_type": "ST30-001",
+        "placement": 2,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=ST30-001:1,OP01-016:4,EB04-002:4,OP12-015:4,ST21-014:4,ST31-001:4,EB02-017:4,ST30-012:4,OP04-016:4,OP12-018:2,ST31-005:4,OP17-017:4,ST21-017:1,OP12-037:2,OP13-040:3,OP18-038:2&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent",
+        "placement_str": "2nd (7-1)",
+        "score": {
+          "wins": 7,
+          "losses": 1,
+          "matches": 8,
+          "winRate": 87.5
+        }
+      }
+    ]
+  },
+  {
     "id": "op18-jp-7-mxdigb1n-bq38",
     "tournament_name": "Regional",
     "source_name": "Japan EB05/OP18",
@@ -457,6 +751,132 @@
           "losses": 1,
           "matches": 5,
           "winRate": 80
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-3-mxex94hg-t7sc",
+    "tournament_name": "BCF 1v1",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "Singapore",
+    "host": "Bandai",
+    "player_name": "J999",
+    "deck_name": "Robin",
+    "deck_type": "EB05-010",
+    "placement_str": "T4 (10-2)",
+    "placement": 4,
+    "score": {
+      "wins": 10,
+      "losses": 2,
+      "matches": 12,
+      "winRate": 83.3
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Yellow",
+    "deck_composition_raw": "1nEB05-010a4nOP09-102a4nOP13-113a3nEB05-050a4nEB05-057a4nOP17-109a3nEB05-052a4nEB04-058a4nEB05-055a4nOP17-114a1nOP17-112a4nEB04-018a4nEB05-016a3nOP17-022a4nOP14-118",
+    "tournament_results": [
+      {
+        "player_name": "J999",
+        "deck_type": "EB05-010",
+        "placement": 4,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=EB05-010:1,OP09-102:4,OP13-113:4,EB05-050:3,EB05-057:4,OP17-109:4,EB05-052:3,EB04-058:4,EB05-055:4,OP17-114:4,OP17-112:1,EB04-018:4,EB05-016:4,OP17-022:3,OP14-118:4&type=optcg"
+        ],
+        "country": "Singapore",
+        "host": "Bandai",
+        "placement_str": "T4 (10-2)",
+        "score": {
+          "wins": 10,
+          "losses": 2,
+          "matches": 12,
+          "winRate": 83.3
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-4-mxex94hg-a5iu",
+    "tournament_name": "BCF 1v1",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "Singapore",
+    "host": "Bandai",
+    "player_name": "Alfred",
+    "deck_name": "Franky",
+    "deck_type": "OP18-021",
+    "placement_str": "T4",
+    "placement": 4,
+    "score": {
+      "wins": 3,
+      "losses": 1,
+      "matches": 4,
+      "winRate": 75
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP18-021a3nOP09-069a4nOP18-061a1nST18-004a2nOP18-066a4nOP18-072a1nEB02-061a4nEB02-017a3nOP13-037a2nOP18-027a4nOP18-034a3nOP18-118a4nOP09-078a4nOP18-075a4nOP18-076a4nOP18-077a3nOP18-078",
+    "tournament_results": [
+      {
+        "player_name": "Alfred",
+        "deck_type": "OP18-021",
+        "placement": 4,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-021:1,OP09-069:3,OP18-061:4,ST18-004:1,OP18-066:2,OP18-072:4,EB02-061:1,EB02-017:4,OP13-037:3,OP18-027:2,OP18-034:4,OP18-118:3,OP09-078:4,OP18-075:4,OP18-076:4,OP18-077:4,OP18-078:3&type=optcg"
+        ],
+        "country": "Singapore",
+        "host": "Bandai",
+        "placement_str": "T4",
+        "score": {
+          "wins": 3,
+          "losses": 1,
+          "matches": 4,
+          "winRate": 75
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-16-mxex94hh-iutk",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent(768)",
+    "player_name": "David",
+    "deck_name": "Blue Buggy",
+    "deck_type": "OP09-042",
+    "placement_str": "T4",
+    "placement": 4,
+    "score": {
+      "wins": 3,
+      "losses": 1,
+      "matches": 4,
+      "winRate": 75
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP09-042a4nOP09-056a2nOP17-054a2nST25-001a4nST25-002a4nST25-004a4nST25-005a4nOP16-056a4nOP09-048a2nOP12-049a2nOP16-051a4nST25-003a4nEB05-021a3nOP09-051a2nOP18-059a4nOP09-057a1nOP16-058",
+    "tournament_results": [
+      {
+        "player_name": "David",
+        "deck_type": "OP09-042",
+        "placement": 4,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP09-042:1,OP09-056:4,OP17-054:2,ST25-001:2,ST25-002:4,ST25-004:4,ST25-005:4,OP16-056:4,OP09-048:4,OP12-049:2,OP16-051:2,ST25-003:4,EB05-021:4,OP09-051:3,OP18-059:2,OP09-057:4,OP16-058:1&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent(768)",
+        "placement_str": "T4",
+        "score": {
+          "wins": 3,
+          "losses": 1,
+          "matches": 4,
+          "winRate": 75
         }
       }
     ]
@@ -583,6 +1003,384 @@
           "losses": 1,
           "matches": 8,
           "winRate": 87.5
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-7-mxex94hg-8cqn",
+    "tournament_name": "BCF 1v1",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "Singapore",
+    "host": "Bandai",
+    "player_name": "gabriel",
+    "deck_name": "Blue Buggy",
+    "deck_type": "OP09-042",
+    "placement_str": "T16",
+    "placement": 8,
+    "score": {
+      "wins": 2,
+      "losses": 1,
+      "matches": 3,
+      "winRate": 66.7
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP09-042a4nOP09-056a2nOP18-051a4nST25-002a4nST25-004a4nST25-005a4nOP16-056a4nOP09-048a2nOP16-051a4nST33-004a4nST25-003a4nEB05-021a3nOP09-051a2nOP18-059a4nOP09-057a1nOP06-058",
+    "tournament_results": [
+      {
+        "player_name": "gabriel",
+        "deck_type": "OP09-042",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP09-042:1,OP09-056:4,OP18-051:2,ST25-002:4,ST25-004:4,ST25-005:4,OP16-056:4,OP09-048:4,OP16-051:2,ST33-004:4,ST25-003:4,EB05-021:4,OP09-051:3,OP18-059:2,OP09-057:4,OP06-058:1&type=optcg"
+        ],
+        "country": "Singapore",
+        "host": "Bandai",
+        "placement_str": "T16",
+        "score": {
+          "wins": 2,
+          "losses": 1,
+          "matches": 3,
+          "winRate": 66.7
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-12-mxex94hg-4806",
+    "tournament_name": "Regional",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "JP",
+    "host": "Bandai(Tokyo)",
+    "player_name": "Tako",
+    "deck_name": "Blue Rocks",
+    "deck_type": "OP17-039",
+    "placement_str": "T16 (8-1)",
+    "placement": 8,
+    "score": {
+      "wins": 8,
+      "losses": 1,
+      "matches": 9,
+      "winRate": 88.9
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP17-039a4nOP08-051a4nOP17-045a4nOP17-052a4nOP17-054a4nOP17-042a2nOP17-044a4nOP17-046a4nOP17-049a4nOP17-040a4nOP17-048a4nOP17-118a4nOP17-055a4nOP17-056",
+    "tournament_results": [
+      {
+        "player_name": "Tako",
+        "deck_type": "OP17-039",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP17-039:1,OP08-051:4,OP17-045:4,OP17-052:4,OP17-054:4,OP17-042:4,OP17-044:2,OP17-046:4,OP17-049:4,OP17-040:4,OP17-048:4,OP17-118:4,OP17-055:4,OP17-056:4&type=optcg"
+        ],
+        "country": "JP",
+        "host": "Bandai(Tokyo)",
+        "placement_str": "T16 (8-1)",
+        "score": {
+          "wins": 8,
+          "losses": 1,
+          "matches": 9,
+          "winRate": 88.9
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-6-mxex94hh-rrkr",
+    "tournament_name": "TC",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "Europe",
+    "host": "Utrecht",
+    "player_name": "Rookae",
+    "deck_name": "Saint gunko",
+    "deck_type": "OP18-060",
+    "placement_str": "T8",
+    "placement": 8,
+    "score": {
+      "wins": 3,
+      "losses": 2,
+      "matches": 5,
+      "winRate": 60
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Black",
+    "deck_composition_raw": "1nOP18-060a4nOP18-084a4nOP18-085a4nOP18-083a3nOP18-088a4nOP18-119a4nOP18-093a2nOP18-093a1nEB05-034a4nOP18-064a1nOP05-119a1nOP18-065a4nOP18-095a4nOP18-096a4nOP15-078a2nOP05-077a4nOP18-097",
+    "tournament_results": [
+      {
+        "player_name": "Rookae",
+        "deck_type": "OP18-060",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-060:1,OP18-084:4,OP18-085:4,OP18-083:4,OP18-088:3,OP18-119:4,OP18-093:4,OP18-093:2,EB05-034:1,OP18-064:4,OP05-119:1,OP18-065:1,OP18-095:4,OP18-096:4,OP15-078:4,OP05-077:2,OP18-097:4&type=optcg"
+        ],
+        "country": "Europe",
+        "host": "Utrecht",
+        "placement_str": "T8",
+        "score": {
+          "wins": 3,
+          "losses": 2,
+          "matches": 5,
+          "winRate": 60
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-17-mxex94hh-nojx",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent(768)",
+    "player_name": "Mark",
+    "deck_name": "Franky",
+    "deck_type": "OP18-021",
+    "placement_str": "T8",
+    "placement": 8,
+    "score": {
+      "wins": 3,
+      "losses": 2,
+      "matches": 5,
+      "winRate": 60
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP18-021a4nOP18-061a3nEB02-035a2nOP18-072a4nEB02-017a3nPRB02-005a2nOP18-031a4nOP18-027a4nOP18-034a4nOP15-078a4nOP09-078a4nOP18-075a4nOP18-076a3nOP18-077a3nOP18-078a2nOP18-038",
+    "tournament_results": [
+      {
+        "player_name": "Mark",
+        "deck_type": "OP18-021",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-021:1,OP18-061:4,EB02-035:3,OP18-072:2,EB02-017:4,PRB02-005:3,OP18-031:2,OP18-027:4,OP18-034:4,OP15-078:4,OP09-078:4,OP18-075:4,OP18-076:4,OP18-077:3,OP18-078:3,OP18-038:2&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent(768)",
+        "placement_str": "T8",
+        "score": {
+          "wins": 3,
+          "losses": 2,
+          "matches": 5,
+          "winRate": 60
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-20-mxex94hh-3cfr",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent(768)",
+    "player_name": "RD SStorm",
+    "deck_name": "Franky",
+    "deck_type": "OP18-021",
+    "placement_str": "17th Place",
+    "placement": 8,
+    "score": {
+      "wins": 2,
+      "losses": 1,
+      "matches": 3,
+      "winRate": 66.7
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP18-021a4nOP18-061a4nEB02-017a4nPRB02-005a4nOP13-027a4nOP18-027a4nOP18-034a2nOP18-029a4nOP15-078a4nOP09-078a4nOP18-075a4nOP18-076a4nOP18-078a4nOP18-038",
+    "tournament_results": [
+      {
+        "player_name": "RD SStorm",
+        "deck_type": "OP18-021",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-021:1,OP18-061:4,EB02-017:4,PRB02-005:4,OP13-027:4,OP18-027:4,OP18-034:4,OP18-029:2,OP15-078:4,OP09-078:4,OP18-075:4,OP18-076:4,OP18-078:4,OP18-038:4&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent(768)",
+        "placement_str": "17th Place",
+        "score": {
+          "wins": 2,
+          "losses": 1,
+          "matches": 3,
+          "winRate": 66.7
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-22-mxex94hh-ugon",
+    "tournament_name": "TC",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent",
+    "player_name": "ric",
+    "deck_name": "Franky",
+    "deck_type": "OP18-021",
+    "placement_str": "3rd (7-1)",
+    "placement": 8,
+    "score": {
+      "wins": 7,
+      "losses": 1,
+      "matches": 8,
+      "winRate": 87.5
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP18-021a2nOP18-070a4nOP18-061a4nOP08-067a3nOP05-074a2nOP18-072a3nEB02-017a4nOP18-027a4nOP18-034a3nOP18-118a3nOP17-022a4nOP09-078a3nOP18-075a4nOP18-076a3nOP18-077a4nOP18-078",
+    "tournament_results": [
+      {
+        "player_name": "ric",
+        "deck_type": "OP18-021",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-021:1,OP18-070:2,OP18-061:4,OP08-067:4,OP05-074:3,OP18-072:2,EB02-017:3,OP18-027:4,OP18-034:4,OP18-118:3,OP17-022:3,OP09-078:4,OP18-075:3,OP18-076:4,OP18-077:3,OP18-078:4&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent",
+        "placement_str": "3rd (7-1)",
+        "score": {
+          "wins": 7,
+          "losses": 1,
+          "matches": 8,
+          "winRate": 87.5
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-23-mxex94hh-hv2j",
+    "tournament_name": "TC",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent",
+    "player_name": "RD Wyzguy",
+    "deck_name": "P Enel",
+    "deck_type": "OP15-058",
+    "placement_str": "5th (7-1)",
+    "placement": 8,
+    "score": {
+      "wins": 7,
+      "losses": 1,
+      "matches": 8,
+      "winRate": 87.5
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP15-058a3nOP12-071a4nOP15-061a3nOP15-066a4nOP15-067a3nST10-010a3nOP12-063a2nOP10-067a1nOP18-064a4nOP15-118a1nOP13-076a3nOP15-074a4nOP15-075a4nOP15-076a4nOP15-077a4nOP15-078a3nOP05-077",
+    "tournament_results": [
+      {
+        "player_name": "RD Wyzguy",
+        "deck_type": "OP15-058",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP15-058:1,OP12-071:3,OP15-061:4,OP15-066:3,OP15-067:4,ST10-010:3,OP12-063:3,OP10-067:2,OP18-064:1,OP15-118:4,OP13-076:1,OP15-074:3,OP15-075:4,OP15-076:4,OP15-077:4,OP15-078:4,OP05-077:3&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent",
+        "placement_str": "5th (7-1)",
+        "score": {
+          "wins": 7,
+          "losses": 1,
+          "matches": 8,
+          "winRate": 87.5
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-24-mxex94hh-mj7c",
+    "tournament_name": "TC",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent",
+    "player_name": "SaffronTCG",
+    "deck_name": "Franky",
+    "deck_type": "OP18-021",
+    "placement_str": "T8",
+    "placement": 8,
+    "score": {
+      "wins": 3,
+      "losses": 2,
+      "matches": 5,
+      "winRate": 60
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP18-021a4nOP18-061a4nEB02-035a2nEB02-061a4nEB02-017a4nPRB02-005a4nOP18-027a4nOP18-034a4nOP15-078a3nOP09-078a1nOP05-077a4nOP18-075a4nOP18-076a4nOP18-078a4nOP18-038",
+    "tournament_results": [
+      {
+        "player_name": "SaffronTCG",
+        "deck_type": "OP18-021",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-021:1,OP18-061:4,EB02-035:4,EB02-061:2,EB02-017:4,PRB02-005:4,OP18-027:4,OP18-034:4,OP15-078:4,OP09-078:3,OP05-077:1,OP18-075:4,OP18-076:4,OP18-078:4,OP18-038:4&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent",
+        "placement_str": "T8",
+        "score": {
+          "wins": 3,
+          "losses": 2,
+          "matches": 5,
+          "winRate": 60
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-25-mxex94hh-mf6s",
+    "tournament_name": "TC",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/6/2026",
+    "country": "NA",
+    "host": "TopCutEvent",
+    "player_name": "Sean",
+    "deck_name": "P Enel",
+    "deck_type": "OP15-058",
+    "placement_str": "T16 (6-2)",
+    "placement": 8,
+    "score": {
+      "wins": 6,
+      "losses": 2,
+      "matches": 8,
+      "winRate": 75
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP15-058a3nOP12-071a4nOP15-061a3nOP15-066a4nOP15-067a3nOP15-071a1nOP09-072a3nOP12-063a2nOP10-067a4nOP15-118a1nOP13-076a3nOP15-074a4nOP15-075a4nOP15-076a4nOP15-077a4nOP15-078a3nOP05-077",
+    "tournament_results": [
+      {
+        "player_name": "Sean",
+        "deck_type": "OP15-058",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP15-058:1,OP12-071:3,OP15-061:4,OP15-066:3,OP15-067:4,OP15-071:3,OP09-072:1,OP12-063:3,OP10-067:2,OP15-118:4,OP13-076:1,OP15-074:3,OP15-075:4,OP15-076:4,OP15-077:4,OP15-078:4,OP05-077:3&type=optcg"
+        ],
+        "country": "NA",
+        "host": "TopCutEvent",
+        "placement_str": "T16 (6-2)",
+        "score": {
+          "wins": 6,
+          "losses": 2,
+          "matches": 8,
+          "winRate": 75
         }
       }
     ]
@@ -919,6 +1717,48 @@
           "losses": 1,
           "matches": 9,
           "winRate": 88.9
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-37-mxex94hh-nifd",
+    "tournament_name": "StoreTC",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/5/2026",
+    "country": "NA",
+    "host": "NLX Treasure",
+    "player_name": "Virtu0so2",
+    "deck_name": "Blue Rocks",
+    "deck_type": "OP17-039",
+    "placement_str": "1st (6-0)",
+    "placement": 1,
+    "score": {
+      "wins": 6,
+      "losses": 0,
+      "matches": 6,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP17-039a3nOP08-051a2nOP17-050a4nOP17-045a3nOP17-052a4nOP17-054a4nOP17-042a2nOP17-044a4nOP17-046a4nOP17-049a4nOP17-040a4nOP17-048a4nOP17-118a4nOP17-055a4nOP17-056",
+    "tournament_results": [
+      {
+        "player_name": "Virtu0so2",
+        "deck_type": "OP17-039",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP17-039:1,OP08-051:3,OP17-050:2,OP17-045:4,OP17-052:3,OP17-054:4,OP17-042:4,OP17-044:2,OP17-046:4,OP17-049:4,OP17-040:4,OP17-048:4,OP17-118:4,OP17-055:4,OP17-056:4&type=optcg"
+        ],
+        "country": "NA",
+        "host": "NLX Treasure",
+        "placement_str": "1st (6-0)",
+        "score": {
+          "wins": 6,
+          "losses": 0,
+          "matches": 6,
+          "winRate": 100
         }
       }
     ]
@@ -1633,6 +2473,174 @@
           "losses": 1,
           "matches": 4,
           "winRate": 75
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-18-mxex94hh-g430",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/5/2026",
+    "country": "Europe",
+    "host": "Utrecht Regional",
+    "player_name": "gionni",
+    "deck_name": "P Enel",
+    "deck_type": "OP15-058",
+    "placement_str": "T16 (11-1)",
+    "placement": 8,
+    "score": {
+      "wins": 11,
+      "losses": 1,
+      "matches": 12,
+      "winRate": 91.7
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP15-058a4nOP12-071a4nOP15-061a4nOP15-066a4nOP15-067a3nST10-010a2nOP09-072a2nOP10-067a4nOP15-118a1nOP13-076a3nOP15-074a4nOP15-075a4nOP15-076a4nOP15-077a4nOP15-078a3nOP05-077",
+    "tournament_results": [
+      {
+        "player_name": "gionni",
+        "deck_type": "OP15-058",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP15-058:1,OP12-071:4,OP15-061:4,OP15-066:4,OP15-067:4,ST10-010:3,OP09-072:2,OP10-067:2,OP15-118:4,OP13-076:1,OP15-074:3,OP15-075:4,OP15-076:4,OP15-077:4,OP15-078:4,OP05-077:3&type=optcg"
+        ],
+        "country": "Europe",
+        "host": "Utrecht Regional",
+        "placement_str": "T16 (11-1)",
+        "score": {
+          "wins": 11,
+          "losses": 1,
+          "matches": 12,
+          "winRate": 91.7
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-29-mxex94hh-d7sz",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/5/2026",
+    "country": "Europe",
+    "host": "Utrecht Regional",
+    "player_name": "deso2121",
+    "deck_name": "Blue Buggy",
+    "deck_type": "OP09-042",
+    "placement_str": "T8",
+    "placement": 8,
+    "score": {
+      "wins": 3,
+      "losses": 2,
+      "matches": 5,
+      "winRate": 60
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP09-042a4nOP09-056a4nOP18-047a2nOP18-051a2nOP17-054a4nST25-001a3nST25-002a3nST25-005a1nEB05-028a4nOP16-056a4nOP09-048a4nST25-003a4nEB05-021a2nOP09-051a2nOP18-059a4nOP09-057a3nOP09-060",
+    "tournament_results": [
+      {
+        "player_name": "deso2121",
+        "deck_type": "OP09-042",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP09-042:1,OP09-056:4,OP18-047:4,OP18-051:2,OP17-054:2,ST25-001:4,ST25-002:3,ST25-005:3,EB05-028:1,OP16-056:4,OP09-048:4,ST25-003:4,EB05-021:4,OP09-051:2,OP18-059:2,OP09-057:4,OP09-060:3&type=optcg"
+        ],
+        "country": "Europe",
+        "host": "Utrecht Regional",
+        "placement_str": "T8",
+        "score": {
+          "wins": 3,
+          "losses": 2,
+          "matches": 5,
+          "winRate": 60
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-30-mxex94hh-c2hz",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/5/2026",
+    "country": "Europe",
+    "host": "Utrecht Regional",
+    "player_name": "Hrvoje H",
+    "deck_name": "Blue Buggy",
+    "deck_type": "OP09-042",
+    "placement_str": "T8 (11-2)",
+    "placement": 8,
+    "score": {
+      "wins": 11,
+      "losses": 2,
+      "matches": 13,
+      "winRate": 84.6
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP09-042a4nOP09-056a2nOP18-047a4nOP18-051a2nOP17-054a2nST25-002a4nST25-005a4nPRB02-008a4nOP16-056a4nOP09-048a4nST25-003a4nEB05-021a2nOP09-051a4nOP18-059a4nOP09-057a2nOP16-058",
+    "tournament_results": [
+      {
+        "player_name": "Hrvoje H",
+        "deck_type": "OP09-042",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP09-042:1,OP09-056:4,OP18-047:2,OP18-051:4,OP17-054:2,ST25-002:2,ST25-005:4,PRB02-008:4,OP16-056:4,OP09-048:4,ST25-003:4,EB05-021:4,OP09-051:2,OP18-059:4,OP09-057:4,OP16-058:2&type=optcg"
+        ],
+        "country": "Europe",
+        "host": "Utrecht Regional",
+        "placement_str": "T8 (11-2)",
+        "score": {
+          "wins": 11,
+          "losses": 2,
+          "matches": 13,
+          "winRate": 84.6
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-eng-34-mxex94hh-mdq5",
+    "tournament_name": "Regional",
+    "source_name": "English EB05/OP18",
+    "start_date": "12/5/2026",
+    "country": "Europe",
+    "host": "Utrecht Regional",
+    "player_name": "mirkosp95",
+    "deck_name": "Blue Buggy",
+    "deck_type": "OP09-042",
+    "placement_str": "T32 (8-2)",
+    "placement": 8,
+    "score": {
+      "wins": 8,
+      "losses": 2,
+      "matches": 10,
+      "winRate": 80
+    },
+    "set_group": "OP18",
+    "format": "English EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP09-042a4nOP09-056a3nOP18-047a3nOP18-051a3nST25-001a4nST25-002a4nST25-005a4nOP16-056a4nOP09-048a1nP-084a4nST25-003a4nEB05-021a4nOP09-051a2nOP18-059a4nOP09-057a2nOP09-060",
+    "tournament_results": [
+      {
+        "player_name": "mirkosp95",
+        "deck_type": "OP09-042",
+        "placement": 8,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP09-042:1,OP09-056:4,OP18-047:3,OP18-051:3,ST25-001:3,ST25-002:4,ST25-005:4,OP16-056:4,OP09-048:4,P-084:1,ST25-003:4,EB05-021:4,OP09-051:4,OP18-059:2,OP09-057:4,OP09-060:2&type=optcg"
+        ],
+        "country": "Europe",
+        "host": "Utrecht Regional",
+        "placement_str": "T32 (8-2)",
+        "score": {
+          "wins": 8,
+          "losses": 2,
+          "matches": 10,
+          "winRate": 80
         }
       }
     ]
