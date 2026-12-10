@@ -1,5 +1,341 @@
 [
   {
+    "id": "op18-jp-1-mxi147z6-vphe",
+    "tournament_name": "ShopEvent",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/9/2026",
+    "country": "JP",
+    "host": "Cardshop",
+    "player_name": "Rassan",
+    "deck_name": "Saint Gunko",
+    "deck_type": "OP18-060",
+    "placement_str": "1st (4-0)",
+    "placement": 1,
+    "score": {
+      "wins": 4,
+      "losses": 0,
+      "matches": 4,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Black",
+    "deck_composition_raw": "1nOP18-060a4nOP18-084a4nOP18-085a1nOP13-089a4nOP18-083a1nOP13-091a4nOP18-088a4nOP18-119a4nOP18-093a2nOP18-093a2nEB05-034a4nOP18-064a4nOP18-065a4nOP18-095a4nOP18-096a4nOP18-097",
+    "tournament_results": [
+      {
+        "player_name": "Rassan",
+        "deck_type": "OP18-060",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-060:1,OP18-084:4,OP18-085:4,OP13-089:1,OP18-083:4,OP13-091:1,OP18-088:4,OP18-119:4,OP18-093:4,OP18-093:2,EB05-034:2,OP18-064:4,OP18-065:4,OP18-095:4,OP18-096:4,OP18-097:4&type=optcg"
+        ],
+        "country": "JP",
+        "host": "Cardshop",
+        "placement_str": "1st (4-0)",
+        "score": {
+          "wins": 4,
+          "losses": 0,
+          "matches": 4,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-2-mxi147z6-gc2k",
+    "tournament_name": "SB",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/9/2026",
+    "country": "JP",
+    "host": "BINKS",
+    "player_name": "NA",
+    "deck_name": "Red Law",
+    "deck_type": "OP14-001",
+    "placement_str": "1st Place",
+    "placement": 1,
+    "score": {
+      "wins": 5,
+      "losses": 0,
+      "matches": 5,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Red",
+    "deck_composition_raw": "1nOP14-001a4nOP14-010a4nOP14-013a3nOP14-004a4nOP14-011a3nEB05-006a4nOP18-011a4nOP14-002a4nPRB02-003a1nOP14-016a4nEB05-001a2nOP14-015a3nOP14-009a1nOP09-118a3nOP17-005a1nOP14-018a4nOP14-019a1nST21-017",
+    "tournament_results": [
+      {
+        "player_name": "NA",
+        "deck_type": "OP14-001",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP14-001:1,OP14-010:4,OP14-013:4,OP14-004:3,OP14-011:4,EB05-006:3,OP18-011:4,OP14-002:4,PRB02-003:4,OP14-016:1,EB05-001:4,OP14-015:2,OP14-009:3,OP09-118:1,OP17-005:3,OP14-018:1,OP14-019:4,ST21-017:1&type=optcg"
+        ],
+        "country": "JP",
+        "host": "BINKS",
+        "placement_str": "1st Place",
+        "score": {
+          "wins": 5,
+          "losses": 0,
+          "matches": 5,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-3-mxi147z6-zmv3",
+    "tournament_name": "SB",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/9/2026",
+    "country": "JP",
+    "host": "CardDonimo",
+    "player_name": "Arakarasu",
+    "deck_name": "Franky",
+    "deck_type": "OP18-021",
+    "placement_str": "1st (4-0)",
+    "placement": 1,
+    "score": {
+      "wins": 4,
+      "losses": 0,
+      "matches": 4,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP18-021a2nOP15-069a4nOP18-061a4nOP18-072a4nEB02-017a4nOP18-031a4nOP18-034a3nOP18-029a4nOP18-118a4nOP15-078a3nOP18-075a4nOP18-076a4nOP18-077a4nOP18-078a2nOP18-038",
+    "tournament_results": [
+      {
+        "player_name": "Arakarasu",
+        "deck_type": "OP18-021",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-021:1,OP15-069:2,OP18-061:4,OP18-072:4,EB02-017:4,OP18-031:4,OP18-034:4,OP18-029:3,OP18-118:4,OP15-078:4,OP18-075:3,OP18-076:4,OP18-077:4,OP18-078:4,OP18-038:2&type=optcg"
+        ],
+        "country": "JP",
+        "host": "CardDonimo",
+        "placement_str": "1st (4-0)",
+        "score": {
+          "wins": 4,
+          "losses": 0,
+          "matches": 4,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-4-mxi147z6-vkfj",
+    "tournament_name": "FS",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/9/2026",
+    "country": "JP",
+    "host": "Fullcomp",
+    "player_name": "nahu",
+    "deck_name": "Robin",
+    "deck_type": "EB05-010",
+    "placement_str": "1st (4-0)",
+    "placement": 1,
+    "score": {
+      "wins": 4,
+      "losses": 0,
+      "matches": 4,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Yellow",
+    "deck_composition_raw": "1nEB05-010a4nOP09-106a4nOP13-113a3nEB05-050a3nEB05-057a4nOP17-109a3nOP12-112a3nEB05-052a2nEB04-058a4nEB05-055a4nOP17-114a2nOP17-112a4nOP18-031a4nEB05-016a4nOP17-022a2nOP14-118",
+    "tournament_results": [
+      {
+        "player_name": "nahu",
+        "deck_type": "EB05-010",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=EB05-010:1,OP09-106:4,OP13-113:4,EB05-050:3,EB05-057:3,OP17-109:4,OP12-112:3,EB05-052:3,EB04-058:2,EB05-055:4,OP17-114:4,OP17-112:2,OP18-031:4,EB05-016:4,OP17-022:4,OP14-118:2&type=optcg"
+        ],
+        "country": "JP",
+        "host": "Fullcomp",
+        "placement_str": "1st (4-0)",
+        "score": {
+          "wins": 4,
+          "losses": 0,
+          "matches": 4,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-5-mxi147z6-2wet",
+    "tournament_name": "EGB",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/9/2026",
+    "country": "JP",
+    "host": "Girafull(44)",
+    "player_name": "Sheep_not",
+    "deck_name": "Blue Buggy",
+    "deck_type": "OP09-042",
+    "placement_str": "1st (5-0)",
+    "placement": 1,
+    "score": {
+      "wins": 5,
+      "losses": 0,
+      "matches": 5,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP09-042a4nOP09-056a2nOP18-051a4nOP18-053a1nOP17-054a4nOP10-045a4nST25-002a2nST25-005a4nOP16-056a4nOP09-048a4nST25-003a4nEB05-021a3nOP09-051a4nOP18-059a4nOP09-057a2nOP09-060",
+    "tournament_results": [
+      {
+        "player_name": "Sheep_not",
+        "deck_type": "OP09-042",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP09-042:1,OP09-056:4,OP18-051:2,OP18-053:4,OP17-054:1,OP10-045:4,ST25-002:4,ST25-005:2,OP16-056:4,OP09-048:4,ST25-003:4,EB05-021:4,OP09-051:3,OP18-059:4,OP09-057:4,OP09-060:2&type=optcg"
+        ],
+        "country": "JP",
+        "host": "Girafull(44)",
+        "placement_str": "1st (5-0)",
+        "score": {
+          "wins": 5,
+          "losses": 0,
+          "matches": 5,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-6-mxi147z6-8a15",
+    "tournament_name": "FS",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/9/2026",
+    "country": "JP",
+    "host": "Corgi(22)",
+    "player_name": "Morimori",
+    "deck_name": "Blue Buggy",
+    "deck_type": "OP09-042",
+    "placement_str": "1st Place",
+    "placement": 1,
+    "score": {
+      "wins": 5,
+      "losses": 0,
+      "matches": 5,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Blue",
+    "deck_composition_raw": "1nOP09-042a4nOP09-056a2nOP18-051a4nOP18-053a2nOP17-054a4nST25-002a4nST25-005a4nOP16-056a4nOP09-048a4nST25-003a4nEB05-021a4nOP09-051a4nOP18-059a4nOP09-057a2nOP16-058",
+    "tournament_results": [
+      {
+        "player_name": "Morimori",
+        "deck_type": "OP09-042",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP09-042:1,OP09-056:4,OP18-051:2,OP18-053:4,OP17-054:2,ST25-002:4,ST25-005:4,OP16-056:4,OP09-048:4,ST25-003:4,EB05-021:4,OP09-051:4,OP18-059:4,OP09-057:4,OP16-058:2&type=optcg"
+        ],
+        "country": "JP",
+        "host": "Corgi(22)",
+        "placement_str": "1st Place",
+        "score": {
+          "wins": 5,
+          "losses": 0,
+          "matches": 5,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-7-mxi147z6-1n50",
+    "tournament_name": "FS",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/8/2026",
+    "country": "JP",
+    "host": "Cardshop",
+    "player_name": "Renren",
+    "deck_name": "Franky",
+    "deck_type": "OP18-021",
+    "placement_str": "1st (5-0)",
+    "placement": 1,
+    "score": {
+      "wins": 5,
+      "losses": 0,
+      "matches": 5,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Purple",
+    "deck_composition_raw": "1nOP18-021a4nOP18-061a3nEB02-035a4nOP18-072a4nEB02-017a3nPRB02-005a4nOP18-027a4nOP18-034a4nOP15-078a3nOP09-078a4nOP18-075a4nOP18-076a3nOP18-077a3nOP18-078a3nOP18-038",
+    "tournament_results": [
+      {
+        "player_name": "Renren",
+        "deck_type": "OP18-021",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-021:1,OP18-061:4,EB02-035:3,OP18-072:4,EB02-017:4,PRB02-005:3,OP18-027:4,OP18-034:4,OP15-078:4,OP09-078:3,OP18-075:4,OP18-076:4,OP18-077:3,OP18-078:3,OP18-038:3&type=optcg"
+        ],
+        "country": "JP",
+        "host": "Cardshop",
+        "placement_str": "1st (5-0)",
+        "score": {
+          "wins": 5,
+          "losses": 0,
+          "matches": 5,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
+    "id": "op18-jp-8-mxi147z6-b70o",
+    "tournament_name": "FS",
+    "source_name": "Japan EB05/OP18",
+    "start_date": "12/8/2026",
+    "country": "JP",
+    "host": "Cardshop",
+    "player_name": "Shishi",
+    "deck_name": "Saint Gunko",
+    "deck_type": "OP18-060",
+    "placement_str": "1st (4-0)",
+    "placement": 1,
+    "score": {
+      "wins": 4,
+      "losses": 0,
+      "matches": 4,
+      "winRate": 100
+    },
+    "set_group": "OP18",
+    "format": "Japan EB05/OP18 - OP18",
+    "deck_color": "Black",
+    "deck_composition_raw": "1nOP18-060a4nOP18-084a4nOP18-085a4nOP18-083a4nOP18-088a4nOP18-119a4nOP18-093a1nOP18-093a3nOP17-074a4nOP18-064a4nOP18-095a4nOP18-096a3nOP15-078a3nOP05-077a4nOP18-097",
+    "tournament_results": [
+      {
+        "player_name": "Shishi",
+        "deck_type": "OP18-060",
+        "placement": 1,
+        "deck_list_url": [
+          "https://deckbuilder.egmanevents.com/?deck=OP18-060:1,OP18-084:4,OP18-085:4,OP18-083:4,OP18-088:4,OP18-119:4,OP18-093:4,OP18-093:1,OP17-074:3,OP18-064:4,OP18-095:4,OP18-096:4,OP15-078:3,OP05-077:3,OP18-097:4&type=optcg"
+        ],
+        "country": "JP",
+        "host": "Cardshop",
+        "placement_str": "1st (4-0)",
+        "score": {
+          "wins": 4,
+          "losses": 0,
+          "matches": 4,
+          "winRate": 100
+        }
+      }
+    ]
+  },
+  {
     "id": "op18-eng-3-mxex94hh-dmm9",
     "tournament_name": "TC",
     "source_name": "English EB05/OP18",
