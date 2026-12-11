@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T19:46:53.831Z",
-  "date_label": "jeudi 10 décembre",
+  "updated_at": "2026-12-11T20:59:00.327Z",
+  "date_label": "vendredi 11 décembre",
   "all": {
     "hausses": [
       {
@@ -177,19 +177,19 @@
         "image_url": "https://scalpeurs.com/img/cards-fr/op17-p156.webp"
       },
       {
-        "id": "fr-eb02-EB02-061-3-79",
-        "card_code": "EB02-061",
-        "name": "Monkey D. Luffy",
+        "id": "fr-op09-OP09-118-3-148",
+        "card_code": "OP09-118",
+        "name": "Gol.D.Roger",
         "variant_label": "Manga Rare 👑",
-        "subtitle": "EB02-061 · Manga Rare 👑",
+        "subtitle": "OP09-118 · Manga Rare 👑",
         "rarity": "SEC",
         "language": "fr",
         "flag_url": "/media/flag-fr.png",
-        "current_price": 1599,
-        "previous_price": 4662,
-        "diff_eur": -3063,
-        "diff_percent": -65.7,
-        "image_url": "https://scalpeurs.com/img/cards-fr/eb02-p079.webp"
+        "current_price": 7000,
+        "previous_price": 9574,
+        "diff_eur": -2574,
+        "diff_percent": -26.9,
+        "image_url": "https://scalpeurs.com/img/cards-fr/op09-p148.webp"
       }
     ]
   },
