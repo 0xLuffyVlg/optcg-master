@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T20:59:00.327Z",
-  "date_label": "vendredi 11 décembre",
+  "updated_at": "2026-12-12T19:44:19.687Z",
+  "date_label": "samedi 12 décembre",
   "all": {
     "hausses": [
       {
@@ -74,10 +74,10 @@
         "rarity": "SEC",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 2200,
+        "current_price": 2150,
         "previous_price": 7430,
-        "diff_eur": -5230,
-        "diff_percent": -70.4,
+        "diff_eur": -5280,
+        "diff_percent": -71.1,
         "image_url": "https://scalpeurs.com/img/cards-jp/op17-p156.webp"
       },
       {
@@ -89,10 +89,10 @@
         "rarity": "SEC",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 4700,
+        "current_price": 4485,
         "previous_price": 9574,
-        "diff_eur": -4874,
-        "diff_percent": -50.9,
+        "diff_eur": -5089,
+        "diff_percent": -53.2,
         "image_url": "https://scalpeurs.com/img/cards-jp/op09-p148.webp"
       }
     ]
@@ -266,9 +266,9 @@
         "rarity": "SEC",
         "language": "en",
         "flag_url": "/media/flag-en.png",
-        "current_price": 4296,
+        "current_price": 4295,
         "previous_price": 7430,
-        "diff_eur": -3134,
+        "diff_eur": -3135,
         "diff_percent": -42.2,
         "image_url": "https://scalpeurs.com/img/cards-en/op17-p156.webp"
       },
@@ -281,10 +281,10 @@
         "rarity": "SEC",
         "language": "en",
         "flag_url": "/media/flag-en.png",
-        "current_price": 7190,
+        "current_price": 7500,
         "previous_price": 10194,
-        "diff_eur": -3004,
-        "diff_percent": -29.5,
+        "diff_eur": -2694,
+        "diff_percent": -26.4,
         "image_url": "https://scalpeurs.com/img/cards-en/op05-p146.webp"
       }
     ]
@@ -322,19 +322,19 @@
         "image_url": "https://scalpeurs.com/img/cards-jp/eb02-p093.webp"
       },
       {
-        "id": "jp-op09-OP09-004-4-9",
-        "card_code": "OP09-004",
-        "name": "Shanks",
-        "variant_label": "Manga Rare 👑",
-        "subtitle": "OP09-004 · Manga Rare 👑",
-        "rarity": "SR",
+        "id": "jp-promo-lecafig-OP01-001-reg-2",
+        "card_code": "OP01-001",
+        "name": "Roronoa Zoro",
+        "variant_label": "Base",
+        "subtitle": "OP01-001",
+        "rarity": "L",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 740,
-        "previous_price": 221,
-        "diff_eur": 519,
-        "diff_percent": 235.5,
-        "image_url": "https://scalpeurs.com/img/cards-jp/op09-p009.webp"
+        "current_price": 260,
+        "previous_price": 75,
+        "diff_eur": 185,
+        "diff_percent": 246.9,
+        "image_url": "https://scalpeurs.com/img/cards-jp/promo-lecafig-p002.webp"
       }
     ],
     "baisses": [
@@ -362,10 +362,10 @@
         "rarity": "SEC",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 2200,
+        "current_price": 2150,
         "previous_price": 7430,
-        "diff_eur": -5230,
-        "diff_percent": -70.4,
+        "diff_eur": -5280,
+        "diff_percent": -71.1,
         "image_url": "https://scalpeurs.com/img/cards-jp/op17-p156.webp"
       },
       {
@@ -377,10 +377,10 @@
         "rarity": "SEC",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 4700,
+        "current_price": 4485,
         "previous_price": 9574,
-        "diff_eur": -4874,
-        "diff_percent": -50.9,
+        "diff_eur": -5089,
+        "diff_percent": -53.2,
         "image_url": "https://scalpeurs.com/img/cards-jp/op09-p148.webp"
       }
     ]
