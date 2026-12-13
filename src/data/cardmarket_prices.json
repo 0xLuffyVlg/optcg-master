@@ -89,7 +89,7 @@
   },
   "EB02-061": {
     "idProduct": 808171,
-    "trend_eur": 8,
+    "trend_eur": 7,
     "low_eur": 4,
     "avg_eur": 6.93,
     "foil_trend_eur": 0,
@@ -2433,9 +2433,9 @@
   },
   "EB03-024": {
     "idProduct": 858302,
-    "trend_eur": 17,
+    "trend_eur": 15,
     "low_eur": 4.4,
-    "avg_eur": 17,
+    "avg_eur": 15,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/fr/OnePiece/Products/Singles/Heroines-Edition/Nefeltari-Vivi-EB03-024-V1?language=2"
   },
@@ -6673,7 +6673,7 @@
   },
   "OP15-078": {
     "idProduct": 875085,
-    "trend_eur": 21.9,
+    "trend_eur": 20,
     "low_eur": 17.9,
     "avg_eur": 18.23,
     "foil_trend_eur": 0,
@@ -9217,7 +9217,7 @@
   },
   "OP13-120": {
     "idProduct": 845681,
-    "trend_eur": 2.39,
+    "trend_eur": 2.35,
     "low_eur": 2.7,
     "avg_eur": 5.57,
     "foil_trend_eur": 0,
@@ -9233,7 +9233,7 @@
   },
   "OP09-118": {
     "idProduct": 786547,
-    "trend_eur": 9.5,
+    "trend_eur": 9.49,
     "low_eur": 14.9,
     "avg_eur": 16.72,
     "foil_trend_eur": 0,
@@ -20009,7 +20009,7 @@
   },
   "ST21-014": {
     "idProduct": 808776,
-    "trend_eur": 3.9,
+    "trend_eur": 3.95,
     "low_eur": 7.99,
     "avg_eur": 8.65,
     "foil_trend_eur": 0,
@@ -21841,9 +21841,9 @@
   },
   "P-022": {
     "idProduct": 692220,
-    "trend_eur": 14.49,
+    "trend_eur": 14.99,
     "low_eur": 17.5,
-    "avg_eur": 14.49,
+    "avg_eur": 14.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-022"
   },
@@ -22385,9 +22385,9 @@
   },
   "P-114": {
     "idProduct": 865640,
-    "trend_eur": 4,
+    "trend_eur": 3.99,
     "low_eur": 3.94,
-    "avg_eur": 4,
+    "avg_eur": 3.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-114"
   },
@@ -24641,9 +24641,9 @@
   },
   "P-163": {
     "idProduct": 0,
-    "trend_eur": 39,
+    "trend_eur": 34.99,
     "low_eur": 350,
-    "avg_eur": 39,
+    "avg_eur": 34.99,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=P-163"
   },
@@ -24673,9 +24673,9 @@
   },
   "OP18-003": {
     "idProduct": 0,
-    "trend_eur": 22,
+    "trend_eur": 24,
     "low_eur": 0,
-    "avg_eur": 22,
+    "avg_eur": 24,
     "foil_trend_eur": 0,
     "url": "https://www.cardmarket.com/en/OnePiece/Products/Search?searchString=OP18-003"
   },

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T19:44:19.687Z",
-  "date_label": "samedi 12 décembre",
+  "updated_at": "2026-12-13T19:10:48.434Z",
+  "date_label": "dimanche 13 décembre",
   "all": {
     "hausses": [
       {
@@ -281,10 +281,10 @@
         "rarity": "SEC",
         "language": "en",
         "flag_url": "/media/flag-en.png",
-        "current_price": 7500,
+        "current_price": 7190,
         "previous_price": 10194,
-        "diff_eur": -2694,
-        "diff_percent": -26.4,
+        "diff_eur": -3004,
+        "diff_percent": -29.5,
         "image_url": "https://scalpeurs.com/img/cards-en/op05-p146.webp"
       }
     ]
