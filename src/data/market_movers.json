@@ -1,23 +1,8 @@
 {
-  "updated_at": "2026-12-14T20:59:48.648Z",
-  "date_label": "lundi 14 décembre",
+  "updated_at": "2026-12-16T00:27:22.463Z",
+  "date_label": "mercredi 16 décembre",
   "all": {
     "hausses": [
-      {
-        "id": "en-champ2024-OP05-091-reg-14",
-        "card_code": "OP05-091",
-        "name": "Rebecca",
-        "variant_label": "Rebecca",
-        "subtitle": "OP05-091 · Rebecca",
-        "rarity": "SR",
-        "language": "en",
-        "flag_url": "/media/flag-en.png",
-        "current_price": 5800,
-        "previous_price": 2043,
-        "diff_eur": 3757,
-        "diff_percent": 183.9,
-        "image_url": "https://scalpeurs.com/img/cards-en/champ2024-p014.webp"
-      },
       {
         "id": "en-op11-OP05-119-9-149",
         "card_code": "OP05-119",
@@ -47,6 +32,21 @@
         "diff_eur": 3532,
         "diff_percent": 101.9,
         "image_url": "https://scalpeurs.com/img/cards-en/champ2025-p006.webp"
+      },
+      {
+        "id": "en-pack-championship-ST10-013-2-51",
+        "card_code": "ST10-013",
+        "name": "Eustass\"Captain\"Kid",
+        "variant_label": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
+        "subtitle": "ST10-013 · Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
+        "rarity": "SR",
+        "language": "en",
+        "flag_url": "/media/flag-en.png",
+        "current_price": 4000,
+        "previous_price": 1663,
+        "diff_eur": 2337,
+        "diff_percent": 140.5,
+        "image_url": "https://scalpeurs.com/img/cards-en/pack-championship-p051.webp"
       }
     ],
     "baisses": [
@@ -196,21 +196,6 @@
   "en": {
     "hausses": [
       {
-        "id": "en-champ2024-OP05-091-reg-14",
-        "card_code": "OP05-091",
-        "name": "Rebecca",
-        "variant_label": "Rebecca",
-        "subtitle": "OP05-091 · Rebecca",
-        "rarity": "SR",
-        "language": "en",
-        "flag_url": "/media/flag-en.png",
-        "current_price": 5800,
-        "previous_price": 2043,
-        "diff_eur": 3757,
-        "diff_percent": 183.9,
-        "image_url": "https://scalpeurs.com/img/cards-en/champ2024-p014.webp"
-      },
-      {
         "id": "en-op11-OP05-119-9-149",
         "card_code": "OP05-119",
         "name": "Monkey.D.Luffy",
@@ -239,6 +224,21 @@
         "diff_eur": 3532,
         "diff_percent": 101.9,
         "image_url": "https://scalpeurs.com/img/cards-en/champ2025-p006.webp"
+      },
+      {
+        "id": "en-pack-championship-ST10-013-2-51",
+        "card_code": "ST10-013",
+        "name": "Eustass\"Captain\"Kid",
+        "variant_label": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
+        "subtitle": "ST10-013 · Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
+        "rarity": "SR",
+        "language": "en",
+        "flag_url": "/media/flag-en.png",
+        "current_price": 4000,
+        "previous_price": 1663,
+        "diff_eur": 2337,
+        "diff_percent": 140.5,
+        "image_url": "https://scalpeurs.com/img/cards-en/pack-championship-p051.webp"
       }
     ],
     "baisses": [
@@ -266,10 +266,10 @@
         "rarity": "SEC",
         "language": "en",
         "flag_url": "/media/flag-en.png",
-        "current_price": 4293,
+        "current_price": 4286,
         "previous_price": 7430,
-        "diff_eur": -3137,
-        "diff_percent": -42.2,
+        "diff_eur": -3144,
+        "diff_percent": -42.3,
         "image_url": "https://scalpeurs.com/img/cards-en/op17-p156.webp"
       },
       {
