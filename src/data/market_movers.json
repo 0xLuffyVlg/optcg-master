@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T11:00:50.418Z",
-  "date_label": "jeudi 17 décembre",
+  "updated_at": "2026-12-18T10:37:48.079Z",
+  "date_label": "vendredi 18 décembre",
   "all": {
     "hausses": [
       {
@@ -34,19 +34,19 @@
         "image_url": "https://scalpeurs.com/img/cards-en/champ2025-p006.webp"
       },
       {
-        "id": "en-pack-championship-ST10-013-2-51",
-        "card_code": "ST10-013",
-        "name": "Eustass\"Captain\"Kid",
-        "variant_label": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
-        "subtitle": "ST10-013 · Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
-        "rarity": "SR",
+        "id": "en-op09-OP09-118-3-148",
+        "card_code": "OP09-118",
+        "name": "Gol.D.Roger",
+        "variant_label": "Manga Rare 👑",
+        "subtitle": "OP09-118 · Manga Rare 👑",
+        "rarity": "SEC",
         "language": "en",
         "flag_url": "/media/flag-en.png",
-        "current_price": 4000,
-        "previous_price": 1663,
-        "diff_eur": 2337,
-        "diff_percent": 140.5,
-        "image_url": "https://scalpeurs.com/img/cards-en/pack-championship-p051.webp"
+        "current_price": 13000,
+        "previous_price": 9574,
+        "diff_eur": 3426,
+        "diff_percent": 35.8,
+        "image_url": "https://scalpeurs.com/img/cards-en/op09-p148.webp"
       }
     ],
     "baisses": [
@@ -74,10 +74,10 @@
         "rarity": "SEC",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 4650,
+        "current_price": 4599,
         "previous_price": 9574,
-        "diff_eur": -4924,
-        "diff_percent": -51.4,
+        "diff_eur": -4975,
+        "diff_percent": -52,
         "image_url": "https://scalpeurs.com/img/cards-jp/op09-p148.webp"
       },
       {
@@ -226,19 +226,19 @@
         "image_url": "https://scalpeurs.com/img/cards-en/champ2025-p006.webp"
       },
       {
-        "id": "en-pack-championship-ST10-013-2-51",
-        "card_code": "ST10-013",
-        "name": "Eustass\"Captain\"Kid",
-        "variant_label": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
-        "subtitle": "ST10-013 · Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
-        "rarity": "SR",
+        "id": "en-op09-OP09-118-3-148",
+        "card_code": "OP09-118",
+        "name": "Gol.D.Roger",
+        "variant_label": "Manga Rare 👑",
+        "subtitle": "OP09-118 · Manga Rare 👑",
+        "rarity": "SEC",
         "language": "en",
         "flag_url": "/media/flag-en.png",
-        "current_price": 4000,
-        "previous_price": 1663,
-        "diff_eur": 2337,
-        "diff_percent": 140.5,
-        "image_url": "https://scalpeurs.com/img/cards-en/pack-championship-p051.webp"
+        "current_price": 13000,
+        "previous_price": 9574,
+        "diff_eur": 3426,
+        "diff_percent": 35.8,
+        "image_url": "https://scalpeurs.com/img/cards-en/op09-p148.webp"
       }
     ],
     "baisses": [
@@ -362,10 +362,10 @@
         "rarity": "SEC",
         "language": "jp",
         "flag_url": "/media/flag-jp.png",
-        "current_price": 4650,
+        "current_price": 4599,
         "previous_price": 9574,
-        "diff_eur": -4924,
-        "diff_percent": -51.4,
+        "diff_eur": -4975,
+        "diff_percent": -52,
         "image_url": "https://scalpeurs.com/img/cards-jp/op09-p148.webp"
       },
       {
